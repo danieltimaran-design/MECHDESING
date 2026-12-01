@@ -1,0 +1,8 @@
+streamlit>=1.35,<2
+numpy>=1.24,<3
+pandas>=2.0,<3
+matplotlib>=3.7,<4
+reportlab>=4.0,<5
+plotly>=5.18,<8
+
+trimesh>=4.0,<5
